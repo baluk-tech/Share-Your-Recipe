@@ -1,0 +1,104 @@
+body {
+  font-family: 'Inter Variable', sans-serif;
+}
+
+:root{
+    --recipecard-width: 17rem;
+}
+.intro {
+    background-color: #ffedcc;
+    margin-top: 3px;
+    padding: 120px 0;
+}
+
+.color-orange {
+    color: orange;
+}
+
+.bg-color {
+    background-color: #fff6e6;
+}
+
+.bg-orange {
+    background-color: orange;
+}
+
+.icon-size {
+    font-size: 30px;
+    background-color: #fff6e6;
+    border: 2px solid orange;
+}
+
+.card-padding {
+    padding: 0 150px;
+}
+
+.card-size {
+    height: 90%;
+    padding: 20px 10px 0 10px;
+}
+
+.grid-template{
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
+.active-link {
+    color: orange;
+    text-decoration: none;
+}
+
+.inactive-login {
+    text-decoration: none;
+    color: orange;
+}
+
+.inactive-link {
+    text-decoration: none;
+    color: gray;
+}
+
+.login-card {
+    background-color: #fff6e6;
+    height: 100vh;
+}
+
+.w-min {
+    width: min-content;
+}
+
+.h-min {
+    height: min-content;
+}
+
+.bg-style {
+    background-color: #fff6e6;
+}
+
+.search {
+    width: 500px;
+    height: 40px;
+}
+
+.recipecard-grid-template {
+    grid-template-columns: repeat(auto-fit,minmax(var(--recipecard-width),1fr));
+    gap: 2rem;
+    margin: 0 10rem;
+}
+
+@media screen and (max-width:1214.40px) {
+    .recipecard-grid-template {
+    grid-template-columns: repeat(auto-fit,minmax(var(--recipecard-width),1fr));
+    gap: 2rem;
+    margin: 0 2rem;
+    }
+}
+
+.recipe-card {
+    height: 100%;
+    width:var(--recipecard-width);
+}
+
+.no-result {
+    height: 50vh;
+}
